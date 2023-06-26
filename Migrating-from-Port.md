@@ -10,7 +10,7 @@ The export process takes your running ship and converts it to an archived format
 
 For each ship that you'd like to export:
 
-1. Ensure the ship is stopped (in the ship list, you should see its status displayed as "Stopped" with a dark grey circle indicator).
+1. Ensure the ship is stopped (in the ship list, you should see its status displayed as "Stopped" with a dark grey circle indicator). If it's currently running, click the "Manage" button and from the next screen, click "Stop".
 2. From the ship list, click the "Manage" button.
 3. In the bottom "Ship Migration" panel, click "Export".
 4. Wait for the operation to complete, this may take a bit. When it's finished, a window will pop up showing you where the exported ship file is stored on your computer.
